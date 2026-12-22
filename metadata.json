@@ -1,0 +1,6 @@
+{
+  "name": "Horology Archive",
+  "description": "An editorial watchmaking storefront celebrating personal accomplishment, approachable aspiration, and horological artistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
